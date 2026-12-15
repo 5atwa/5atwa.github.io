@@ -587,7 +587,7 @@ html.no-anim [data-reveal] {
 .shoe-float img {
   width: auto;
   max-width: min(86%, 320px);
-  max-height: clamp(120px, 24dvh, 215px);
+  max-height: clamp(105px, 22dvh, 210px);
   height: auto;
   filter: drop-shadow(0 22px 20px rgba(0, 0, 0, 0.48)) drop-shadow(0 5px 5px rgba(0, 0, 0, 0.35));
   user-select: none;
@@ -866,13 +866,13 @@ html.no-anim [data-reveal] {
 .location__inner {
   flex: 1 1 auto;
   display: grid;
-  grid-template-rows: minmax(185px, 1fr) auto;
+  grid-template-rows: minmax(160px, 1fr) auto;
   min-block-size: 0;
 }
 
 .location__map {
   position: relative;
-  min-block-size: 185px;
+  min-block-size: 160px;
   background: #272522;
   overflow: hidden;
   border-bottom: 1px solid var(--line-light);
@@ -1061,9 +1061,9 @@ html.no-anim [data-reveal] {
 }
 
 /* ==========================================================================
-   ONE-SCREEN LOCK ON STANDARD DESKTOPS (≥ 1060px width & ≥ 660px height)
+   ONE-SCREEN LOCK ON STANDARD DESKTOPS (≥ 1060px width & ≥ 580px height)
    ========================================================================== */
-@media (min-width: 1060px) and (min-height: 660px) {
+@media (min-width: 1060px) and (min-height: 580px) {
   .page-frame {
     height: 100dvh;
   }
