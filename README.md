@@ -24,14 +24,15 @@ No framework, no build step, no external requests for fonts or animation librari
 └── README.md
 ```
 
-### Page sections
+### Page layout (Single-Screen 2.5D Bento Hub)
 
-1. **Poster hero** — giant fitted `5ATWA` wordmark, cut-out clogs on a concrete plinth, verified promo (`UP TO 46% OFF`, `17 / STYLES ONLINE`) and the three top actions: _Shop online_, _Visit the store_, plus social pills.
-2. **Amber ticker** — kinetic marquee (pauses for reduced-motion visitors).
-3. **THE LINKS** — the main event. Amber _Shop online_ card, charcoal _Visit the store_ card (with address), Instagram / Facebook / TikTok cards, and Share / Copy link buttons.
-4. **FIND THE STORE** — live Google Map embed, English + Arabic address, GPS coordinates, _Get directions_ and _Copy address_.
-5. **Footer** — outlined giant `5ATWA`, shortcut links, back-to-top.
-6. **Sticky mobile bar** (≤ 1199 px) — once the hero scrolls away, a compact _Shop online / Directions_ bar stays reachable and steps aside for the footer.
+All destinations live in one unified viewport on desktop (`100dvh`) and adapt cleanly on tablet and mobile:
+
+1. **Top bar** — `5ATWA · FOOTWEAR · CAIRO` brand mark, GPS coordinates, _Share_ pill and _Order Now_ CTA.
+2. **Column 1 — Showcase & Online Store** — giant `5ATWA` display wordmark, cut-out clogs (`glogs.webp`) floating at depth-3 on a concrete plinth, `17 STYLES LIVE`, `UP TO 46% OFF` strip and primary _Shop Online_ button (`5atwa.myeasyorders.com`).
+3. **Column 2 — Social Links & Share** — Instagram, Facebook and TikTok cards on warm bone concrete, plus _Share_ and _Copy link_ actions.
+4. **Column 3 — Store Location & Map** — embedded Google Map, English + Arabic address, GPS coordinates, _Get Directions_ and _Copy Address_.
+5. **Compact footer** — copyright and live-store pricing/map disclaimer.
 
 ---
 
