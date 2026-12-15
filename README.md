@@ -124,14 +124,19 @@ Push this folder to a GitHub/GitLab/Bitbucket repo, then in Netlify choose **Add
 
 `netlify.toml` already sets `publish = "."` and `command = ""`, adds long-lived caching for fonts / vendor scripts, sensible cache windows for images, CSS and JS, and baseline security headers.
 
-### After the first deploy (recommended)
+### Live preview (GitHub Pages)
 
-1. **Make the social preview image absolute.** Open `index.html` and replace the two relative image paths with your live URL so Facebook, WhatsApp, iMessage and X render the preview card:
-   - `<meta property="og:image" content="https://YOUR-SITE.netlify.app/assets/img/og-image.jpg">`
-   - `<meta name="twitter:image" content="https://YOUR-SITE.netlify.app/assets/img/og-image.jpg">`
-   - Optionally add `<link rel="canonical" href="https://YOUR-SITE.netlify.app/">` in `<head>`.
+GitHub Pages is already enabled on the `main` branch, so the site is live at:
+
+**https://ahmedmohamedtahaa2001.github.io/5ATWA/**
+
+`index.html` already uses that URL for `canonical`, `og:url`, `og:image` and `twitter:image`. If you later switch to a Netlify domain or a custom domain, search & replace `https://ahmedmohamedtahaa2001.github.io/5ATWA/` in `index.html` with the new URL and re-deploy.
+
+### After connecting Netlify (recommended for production)
+
+1. **Point the meta URLs at the new domain** if it differs from the GitHub Pages URL (see above), so WhatsApp, Facebook, iMessage and X render the preview card.
 2. **Sitemap (optional):** create `sitemap.xml` with your live URL and add its address to `robots.txt`.
-3. **Custom domain (optional):** Netlify → _Domain management_ → add your domain, then update the absolute URLs above to that domain.
+3. **Custom domain (optional):** Netlify → _Domain management_ → add your domain, then update the canonical / Open Graph URLs to that domain.
 4. **QR code:** encode the final `https://…` URL. Use a high-contrast dark-on-light QR with the amber brand colour as an accent, and always test-print it at the final size before mass printing.
 
 ---
