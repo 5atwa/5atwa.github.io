@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>5ATWA Footwear — Every Link in One Place</title>
+  <meta name="description" content="The official 5ATWA Footwear link hub: shop leather boots, clogs and sandals online, get directions to the store in Cairo, and follow us on Instagram, Facebook and TikTok.">
+  <meta name="author" content="5ATWA Footwear">
+  <meta name="theme-color" content="#3d3c39">
+  <meta name="color-scheme" content="dark light">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph / social sharing. After deploying, replace the relative image path with your full Netlify URL. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="5ATWA Footwear">
+  <meta property="og:title" content="5ATWA Footwear — Every link in one place">
+  <meta property="og:description" content="Shop online, get directions to the store, or follow the drops. Every 5ATWA link, one tap away.">
+  <meta property="og:image" content="assets/img/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="5ATWA Footwear link hub — brown buckle clogs on a concrete plinth in front of giant 5ATWA lettering">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="5ATWA Footwear — Every link in one place">
+  <meta name="twitter:description" content="Shop online, get directions to the store, or follow the drops.">
+  <meta name="twitter:image" content="assets/img/og-image.jpg">
+
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="icon" href="assets/img/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+
+  <!-- Self-hosted fonts = no third-party font requests, faster QR-code landings -->
+  <link rel="preload" href="assets/fonts/anton-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/space-grotesk-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/space-mono-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/img/products/glogs.webp" as="image" type="image/webp" fetchpriority="high">
+  <link rel="stylesheet" href="assets/css/styles.css">
+
+  <!-- Critical safety CSS: if the visitor prefers reduced motion, nothing is ever hidden or animated -->
+  <style>
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .js .line__inner, .js [data-reveal], .js .hero__letter { transform: none !important; opacity: 1 !important; transition: none !important; }
+      .ticker__track, .hero__spark { animation: none !important; }
+    }
+  </style>
+
+  <script>
+    // Adds JS-only styles. The timeout is a safety net: if app.js/GSAP never boots,
+    // html.no-anim forces all animated content visible so nothing stays hidden.
+    document.documentElement.classList.add('js');
+    window.__introTimer = window.setTimeout(function () {
+      if (!window.__introStarted) document.documentElement.classList.add('no-anim');
+    }, 1600);
+  </script>
+
+  <!-- Structured data for local search & Google Maps discovery -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ShoeStore",
+    "@id": "https://5atwa.myeasyorders.com/#store",
+    "name": "5ATWA Footwear",
+    "alternateName": "5atwa",
+    "description": "Egyptian footwear store for leather boots, clogs, sandals and everyday pairs — shop online or in-store in Cairo.",
+    "url": "https://5atwa.myeasyorders.com/",
+    "image": "https://files.easy-orders.net/1760535455279519175.jpeg",
+    "hasMap": "https://www.google.com/maps?q=30.03959083557129,31.26117706298828&z=17&hl=en",
+    "sameAs": [
+      "https://www.instagram.com/5atwastore1/",
+      "https://www.facebook.com/people/5atwa-Footwear/61568268364019/",
+      "https://www.tiktok.com/@5atwa.store"
+    ],
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "12 El-Nabawiya St., Darb Shoghlan, El-Helmeya El-Qadima",
+      "addressLocality": "Cairo",
+      "addressCountry": "EG"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 30.03959083557129,
+      "longitude": 31.26117706298828
+    },
+    "currenciesAccepted": "EGP",
+    "priceRange": "EGP 700–1,200"
+  }
+  </script>
+</head>
+
+<body>
+  <a class="skip-link" href="#links">Skip to links</a>
+
+  <!-- ICON SPRITE (decorative, hidden from assistive tech) -->
+  <svg class="svg-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <symbol id="i-arrow-ur" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+    <symbol id="i-arrow-r" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M12 20V4M6 10l6-6 6 6"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10.2c0 5.1-8 11-8 11s-8-5.9-8-11a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></symbol>
+    <symbol id="i-share" viewBox="0 0 24 24"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="m8.2 10.8 7.6-4.5M8.2 13.2l7.6 4.5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4.5 12.5 5 5 10-11"/></symbol>
+    <symbol id="i-sparkle" viewBox="0 0 24 24"><path d="M12 1.5c.7 6.3 4.2 9.8 10.5 10.5-6.3.7-9.8 4.2-10.5 10.5C11.3 16.2 7.8 12.7 1.5 12 7.8 11.3 11.3 7.8 12 1.5Z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="5"/><circle cx="12" cy="12" r="4.1"/><circle cx="17.2" cy="6.8" r="1.05" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-fb" viewBox="0 0 24 24"><path d="M13.6 21v-7.4h2.5l.4-2.9h-2.9V8.8c0-.85.24-1.43 1.46-1.43h1.55V4.78c-.27-.04-1.19-.12-2.26-.12-2.24 0-3.77 1.37-3.77 3.88v2.16H8v2.9h2.58V21h3.02Z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-tt" viewBox="0 0 24 24"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07Z" fill="currentColor" stroke="none"/></symbol>
+  </svg>
+
+  <div class="page-frame" id="top">
+
+    <!-- ============================================================
+         HEADER — brand, section nav, outlined "Order Now" CTA
+         ============================================================ -->
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="5ATWA Footwear — back to top" data-intro="brand">
+        <span class="brand__name">5ATWA</span>
+        <span class="brand__sub" aria-hidden="true">FOOTWEAR</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary" data-intro="nav">
+        <a class="site-nav__link" href="#links" data-nav="links">Links</a>
+        <a class="site-nav__link" href="#visit" data-nav="visit">Visit</a>
+      </nav>
+
+      <a class="order-btn" href="https://5atwa.myeasyorders.com/" target="_blank" rel="noopener noreferrer"
+         aria-label="Order now on the 5ATWA online store (opens in a new tab)" data-intro="order">
+        <span class="order-btn__handles" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        <span>Order Now</span>
+        <svg class="icon" aria-hidden="true"><use href="#i-arrow-ur"/></svg>
+      </a>
+    </header>
+
+    <main id="main-content">
+
+      <!-- ============================================================
+           POSTER HERO — brand statement + the 3 primary actions.
+           Depth map: 0 backdrop · 1 warm glow · 3 shoe + plinth · 5 grain.
+           Techniques: fitted bleed wordmark, masked letter rise, plinth +
+           shoe entrance, slow float, pointer & scroll parallax.
+           ============================================================ -->
+      <section class="scene hero" id="home" data-scene="hero" aria-labelledby="hero-title">
+
+        <div class="hero__bg layer depth-0" data-depth="0" aria-hidden="true"></div>
+        <div class="hero__glow layer depth-1" data-depth="1" aria-hidden="true"></div>
+        <div class="hero__grain layer depth-5" data-depth="5" aria-hidden="true"></div>
+
+        <svg class="hero__spark hero__spark--a layer depth-5" data-depth="5" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-sparkle"/></svg>
+        <svg class="hero__spark hero__spark--b layer depth-5" data-depth="5" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-sparkle"/></svg>
+        <svg class="hero__spark hero__spark--c layer depth-5" data-depth="5" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-sparkle"/></svg>
+
+        <p class="hero__coords mono" aria-hidden="true">CAIRO, EG · 30.0396° N — 31.2612° E</p>
+
+        <!-- Huge fitted wordmark, sits BEHIND the shoe like a screen-printed poster -->
+        <div class="hero__headline">
+          <h1 class="hero__word" id="hero-title" data-fit aria-label="5ATWA — every link in one place">
+            <span class="hero__letter" data-intro="letter" aria-hidden="true">5</span><span class="hero__letter" data-intro="letter" aria-hidden="true">A</span><span class="hero__letter" data-intro="letter" aria-hidden="true">T</span><span class="hero__letter" data-intro="letter" aria-hidden="true">W</span><span class="hero__letter" data-intro="letter" aria-hidden="true">A</span>
+          </h1>
+        </div>
+
+        <!-- Depth-3 hero object: cut-out shoe floating on a textured concrete plinth -->
+        <div class="hero__visual layer depth-3" data-depth="3" data-intro="visual">
+          <div class="hero__plinth" aria-hidden="true">
+            <div class="plinth__face plinth__top"></div>
+            <div class="plinth__face plinth__front">
+              <span class="plinth__seam"></span>
+              <span class="plinth__stamp">5ATWA<small>FOOTWEAR · CAIRO</small></span>
+            </div>
+            <div class="plinth__face plinth__side"></div>
+          </div>
+
+          <div class="hero__cast-shadow" aria-hidden="true"></div>
+
+          <div class="hero__shoe">
+            <div class="hero__shoe-enter">
+              <div class="shoe__stage is-active" data-slide="0">
+                <img src="assets/img/products/glogs.webp" width="720" height="448" fetchpriority="high" decoding="async"
+                     alt="Pair of brown leather buckle clogs with tan footbeds and chunky soles">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Promo card + collection fact. Verified numbers only: 1300→700 EGP = 46% off · 17 styles live. -->
+        <div class="hero__duo">
+          <a class="hero__promo" href="https://5atwa.myeasyorders.com/" target="_blank" rel="noopener noreferrer"
+             aria-label="Shop selected sale styles on the 5ATWA online store — up to 46% off (opens in a new tab)" data-intro="promo">
+            <span class="promo__box">
+              <span class="promo__kicker mono">UP TO</span>
+              <span class="promo__big">46% <em>OFF</em></span>
+              <span class="promo__note">Selected boots, clogs &amp; everyday pairs.</span>
+            </span>
+            <span class="promo__circle" aria-hidden="true">
+              <span>Shop<br>the sale</span>
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow-ur"/></svg>
+            </span>
+          </a>
+
+          <aside class="hero__stats" aria-label="Collection facts" data-intro="stats">
+            <div class="stats__row" aria-hidden="true">
+              <span class="stats__num">17</span>
+              <span class="stats__slash">/</span>
+              <span class="stats__label mono">STYLES<br>ONLINE</span>
+            </div>
+            <p class="stats__copy">Boots, clogs &amp; sandals — shop online or try a pair on in Cairo.</p>
+          </aside>
+        </div>
+
+        <!-- Desktop quick social links (bottom-left) -->
+        <div class="hero__socials" aria-label="Follow 5ATWA on social media" data-intro="socials">
+          <span class="hero__socials-label mono" aria-hidden="true">FOLLOW /</span>
+          <a class="social-pill" href="https://www.instagram.com/5atwastore1/" target="_blank" rel="noopener noreferrer" aria-label="5ATWA on Instagram (opens in a new tab)">
+            <svg class="icon" aria-hidden="true"><use href="#i-ig"/></svg><span>Instagram</span>
+          </a>
+          <a class="social-pill" href="https://www.facebook.com/people/5atwa-Footwear/61568268364019/" target="_blank" rel="noopener noreferrer" aria-label="5atwa Footwear on Facebook (opens in a new tab)">
+            <svg class="icon" aria-hidden="true"><use href="#i-fb"/></svg><span>Facebook</span>
+          </a>
+          <a class="social-pill" href="https://www.tiktok.com/@5atwa.store" target="_blank" rel="noopener noreferrer" aria-label="5ATWA on TikTok (opens in a new tab)">
+            <svg class="icon" aria-hidden="true"><use href="#i-tt"/></svg><span>TikTok</span>
+          </a>
+        </div>
+
+        <!-- Primary actions: always visible — right side on desktop, right below the shoe on mobile -->
+        <div class="hero__actions" data-intro="actions">
+          <a class="btn btn--amber" href="https://5atwa.myeasyorders.com/" target="_blank" rel="noopener noreferrer" aria-label="Shop online at the 5ATWA store (opens in a new tab)">
+            <span>Shop online</span><svg class="icon" aria-hidden="true"><use href="#i-arrow-ur"/></svg>
+          </a>
+          <a class="btn btn--ghost" href="https://www.google.com/maps?q=30.03959083557129,31.26117706298828&amp;z=17&amp;hl=en" target="_blank" rel="noopener noreferrer" aria-label="Visit the 5ATWA store — open directions in Google Maps (opens in a new tab)">
+            <svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg><span>Visit the store</span><svg class="icon icon--end" aria-hidden="true"><use href="#i-arrow-ur"/></svg>
+          </a>
+        </div>
+      </section>
+
+      <!-- Amber kinetic ticker — poster-like graphic device separating hero from the links -->
+      <div class="ticker" aria-hidden="true">
+        <div class="ticker__track">
+          <div class="ticker__group">
+            <span>LEATHER BOOTS</span><i>✦</i><span>CLOGS</span><i>✦</i><span>SLIDES</span><i>✦</i><span>CAIRO ROOTS</span><i>✦</i><span>SHOP ONLINE</span><i>✦</i><span>TRY IN-STORE</span><i>✦</i>
+            <span>LEATHER BOOTS</span><i>✦</i><span>CLOGS</span><i>✦</i><span>SLIDES</span><i>✦</i><span>CAIRO ROOTS</span><i>✦</i><span>SHOP ONLINE</span><i>✦</i><span>TRY IN-STORE</span><i>✦</i>
+          </div>
+          <div class="ticker__group">
+            <span>LEATHER BOOTS</span><i>✦</i><span>CLOGS</span><i>✦</i><span>SLIDES</span><i>✦</i><span>CAIRO ROOTS</span><i>✦</i><span>SHOP ONLINE</span><i>✦</i><span>TRY IN-STORE</span><i>✦</i>
+            <span>LEATHER BOOTS</span><i>✦</i><span>CLOGS</span><i>✦</i><span>SLIDES</span><i>✦</i><span>CAIRO ROOTS</span><i>✦</i><span>SHOP ONLINE</span><i>✦</i><span>TRY IN-STORE</span><i>✦</i>
+          </div>
+        </div>
+      </div>
+
+      <!-- ============================================================
+           SCENE 01 — THE LINKS (the main event, on bone concrete)
+           Primary actions first: Online store + Directions, then socials.
+           ============================================================ -->
+      <section class="scene links" id="links" data-scene="links" aria-labelledby="links-title">
+        <div class="links__grain layer depth-5" data-depth="5" aria-hidden="true"></div>
+
+        <div class="wrap">
+          <div class="section-head">
+            <div class="section-head__left">
+              <p class="eyebrow"><span aria-hidden="true">01</span> THE LINKS</p>
+              <h2 class="display" id="links-title">
+                <span class="line" data-line><span class="line__inner">EVERY LINK.</span></span>
+                <span class="line line--indent" data-line style="--d:.1s"><span class="line__inner">ONE PLACE<span class="dot-accent">.</span></span></span>
+              </h2>
+            </div>
+            <div class="section-head__right" data-reveal>
+              <p class="lede">Shop the latest drops, follow the day-to-day, or come try a pair on in Cairo. Every 5ATWA link, one tap away.</p>
+              <div class="head-stamp" aria-hidden="true">
+                <svg class="ring" viewBox="0 0 120 120">
+                  <defs><path id="stampCircle" d="M60,60 m-45,0 a45,45 0 1,1 90,0 a45,45 0 1,1 -90,0"/></defs>
+                  <text><textPath href="#stampCircle" startOffset="0">ONLINE • IN-STORE • CAIRO • EGYPT • </textPath></text>
+                </svg>
+                <svg class="head-stamp__star" viewBox="0 0 24 24"><use href="#i-sparkle"/></svg>
+              </div>
+            </div>
+          </div>
+
+          <div class="hub">
+            <!-- Primary links -->
+            <div class="hub__primary">
+              <p class="col-label"><span>SHOP &amp; VISIT</span><span>02 LINKS</span></p>
+
+              <div class="link-card-wrap" data-reveal>
+                <a class="link-card link-card--online" href="https://5atwa.myeasyorders.com/" target="_blank" rel="noopener noreferrer"
+                   aria-label="Shop online at 5ATWA — boots, clogs and sandals on the online store (opens in a new tab)">
+                  <span class="link-card__top mono">
+                    <span>01 / ONLINE</span>
+                    <span class="link-card__chip">17 styles live</span>
+                  </span>
+                  <span class="link-card__title">SHOP<br>ONLINE</span>
+                  <span class="link-card__bottom">
+                    <span>5atwa.myeasyorders.com</span>
+                    <span class="link-card__arrow" aria-hidden="true"><svg class="icon"><use href="#i-arrow-ur"/></svg></span>
+                  </span>
+                  <img class="link-card__shoe" src="assets/img/products/glogs.webp" width="720" height="448" alt="" loading="lazy" decoding="async" aria-hidden="true">
+                </a>
+              </div>
+
+              <div class="link-card-wrap" data-reveal style="--d:.08s">
+                <a class="link-card link-card--visit" href="https://www.google.com/maps?q=30.03959083557129,31.26117706298828&amp;z=17&amp;hl=en" target="_blank" rel="noopener noreferrer"
+                   aria-label="Visit the 5ATWA store at 12 El-Nabawiya St., Darb Shoghlan, Cairo — open Google Maps directions in a new tab">
+                  <span class="link-card__top mono">
+                    <span>02 / IN-STORE</span>
+                    <span class="link-card__chip">CAIRO, EG</span>
+                  </span>
+                  <span class="link-card__title">VISIT<br>THE STORE</span>
+                  <span class="link-card__addr">12 El-Nabawiya St. · Darb Shoghlan, El-Helmeya El-Qadima</span>
+                  <span class="link-card__bottom">
+                    <span>Get directions</span>
+                    <span class="link-card__arrow" aria-hidden="true"><svg class="icon"><use href="#i-arrow-ur"/></svg></span>
+                  </span>
+                  <svg class="link-card__pin" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pin"/></svg>
+                </a>
+              </div>
+            </div>
+
+            <!-- Social links -->
+            <div class="hub__social">
+              <p class="col-label"><span>FOLLOW THE STEPS</span><span>03 PLATFORMS</span></p>
+
+              <a class="social-card" href="https://www.instagram.com/5atwastore1/" target="_blank" rel="noopener noreferrer"
+                 aria-label="Follow 5ATWA on Instagram at 5atwastore1 (opens in a new tab)" data-reveal>
+                <span class="social-card__content">
+                  <span class="social-card__meta mono"><span aria-hidden="true">A1</span><span>@5atwastore1</span></span>
+                  <span class="social-card__name">INSTAGRAM</span>
+                  <span class="social-card__note">New drops, fits &amp; daily stories</span>
+                </span>
+                <span class="social-card__circle" aria-hidden="true"><svg class="icon"><use href="#i-ig"/></svg></span>
+              </a>
+
+              <a class="social-card" href="https://www.facebook.com/people/5atwa-Footwear/61568268364019/" target="_blank" rel="noopener noreferrer"
+                 aria-label="Follow 5atwa Footwear on Facebook (opens in a new tab)" data-reveal style="--d:.07s">
+                <span class="social-card__content">
+                  <span class="social-card__meta mono"><span aria-hidden="true">A2</span><span>5atwa Footwear</span></span>
+                  <span class="social-card__name">FACEBOOK</span>
+                  <span class="social-card__note">News, reviews &amp; messages</span>
+                </span>
+                <span class="social-card__circle" aria-hidden="true"><svg class="icon"><use href="#i-fb"/></svg></span>
+              </a>
+
+              <a class="social-card" href="https://www.tiktok.com/@5atwa.store" target="_blank" rel="noopener noreferrer"
+                 aria-label="Follow 5ATWA on TikTok at 5atwa.store (opens in a new tab)" data-reveal style="--d:.14s">
+                <span class="social-card__content">
+                  <span class="social-card__meta mono"><span aria-hidden="true">A3</span><span>@5atwa.store</span></span>
+                  <span class="social-card__name">TIKTOK</span>
+                  <span class="social-card__note">Behind the scenes &amp; reels</span>
+                </span>
+                <span class="social-card__circle" aria-hidden="true"><svg class="icon"><use href="#i-tt"/></svg></span>
+              </a>
+
+              <div class="share-row" data-reveal>
+                <span class="share-row__label mono">KNOW A SHOE LOVER? PASS IT ON.</span>
+                <div class="share-row__btns">
+                  <button class="share-btn" id="shareBtn" type="button" aria-label="Share this 5ATWA link page">
+                    <svg class="icon" aria-hidden="true"><use href="#i-share"/></svg><span>Share page</span>
+                  </button>
+                  <button class="share-btn" id="copyBtn" type="button" aria-label="Copy this page link to the clipboard">
+                    <svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg><span>Copy link</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================
+           SCENE 02 — FIND THE STORE (the offline link, made tangible)
+           Lazy Google Map + address + directions/copy actions.
+           ============================================================ -->
+      <section class="scene visit" id="visit" data-scene="visit" aria-labelledby="visit-title">
+        <div class="visit__grain layer depth-5" data-depth="5" aria-hidden="true"></div>
+
+        <div class="wrap">
+          <div class="visit__head">
+            <p class="eyebrow eyebrow--light"><span aria-hidden="true">02</span> FIND THE STORE</p>
+            <h2 class="display display--light" id="visit-title">
+              <span class="line" data-line><span class="line__inner">COME TRY</span></span>
+              <span class="line" data-line style="--d:.1s"><span class="line__inner">A PAIR ON<span class="dot-accent">.</span></span></span>
+            </h2>
+          </div>
+
+          <div class="visit__grid">
+            <div class="visit__map" data-reveal>
+              <iframe
+                src="https://www.google.com/maps?q=30.03959083557129,31.26117706298828&amp;z=17&amp;hl=en&amp;output=embed"
+                title="Google Map showing the 5ATWA Footwear store at Darb Shoghlan, El-Helmeya El-Qadima, Cairo"
+                loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+              <span class="visit__map-chip mono"><i class="pulse-dot" aria-hidden="true"></i>5ATWA FOOTWEAR · CAIRO</span>
+              <a class="visit__map-open" href="https://www.google.com/maps?q=30.03959083557129,31.26117706298828&amp;z=17&amp;hl=en" target="_blank" rel="noopener noreferrer"
+                 aria-label="Open the 5ATWA store location in Google Maps (opens in a new tab)">
+                <span>Open in Maps</span><svg class="icon" aria-hidden="true"><use href="#i-arrow-ur"/></svg>
+              </a>
+            </div>
+
+            <div class="visit__info">
+              <div class="visit__address" data-reveal>
+                <p class="visit__label mono">THE ADDRESS</p>
+                <p class="visit__street">12 El-Nabawiya St.</p>
+                <p class="visit__city">Darb Shoghlan, El-Helmeya El-Qadima,<br>Cairo, Egypt</p>
+                <p class="visit__ar" lang="ar" dir="rtl">١٢ شارع النبوية، درب شغلان، الحلمية القديمة، القاهرة</p>
+              </div>
+
+              <p class="visit__coords mono" data-reveal aria-label="GPS coordinates: 30.03959 north, 31.26118 east">
+                <span>30.03959° N</span><span>31.26118° E</span>
+              </p>
+
+              <div class="visit__actions" data-reveal>
+                <a class="btn btn--amber" href="https://www.google.com/maps?q=30.03959083557129,31.26117706298828&amp;z=17&amp;hl=en" target="_blank" rel="noopener noreferrer"
+                   aria-label="Get directions to 5ATWA Footwear in Google Maps (opens in a new tab)">
+                  <svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg><span>Get directions</span><svg class="icon icon--end" aria-hidden="true"><use href="#i-arrow-ur"/></svg>
+                </a>
+                <button class="btn btn--outline-light" id="copyAddressBtn" type="button"
+                        data-address="12 El-Nabawiya St., Darb Shoghlan, El-Helmeya El-Qadima, Cairo, Egypt">
+                  <svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg><span>Copy address</span>
+                </button>
+              </div>
+
+              <p class="visit__note" data-reveal>Tap the map for turn-by-turn directions, or open Google Maps for the latest store info. Prefer shopping from home? Everything is one tap away above.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ============================================================
+         FOOTER — closing statement + link shortcuts + fine print
+         ============================================================ -->
+    <footer class="site-footer" id="footer" aria-label="Site footer">
+      <div class="wrap">
+        <div class="footer__top">
+          <div>
+            <p class="footer__eyebrow mono">5ATWA FOOTWEAR · CAIRO, EGYPT</p>
+            <p class="footer__line">Good shoes. <span>Good links.</span></p>
+          </div>
+          <a class="footer__top-btn" href="#top" aria-label="Back to top of page">
+            <span>Back to top</span><svg class="icon" aria-hidden="true"><use href="#i-arrow-up"/></svg>
+          </a>
+        </div>
+
+        <div class="footer__giant-wrap" data-fit-wrap aria-hidden="true">
+          <span class="footer__giant" data-fit>5ATWA</span>
+        </div>
+
+        <div class="footer__bottom">
+          <p class="mono">© <span id="year">2026</span> 5ATWA Footwear. All rights reserved.</p>
+          <nav class="footer__nav" aria-label="Footer links">
+            <a href="https://5atwa.myeasyorders.com/" target="_blank" rel="noopener noreferrer">Shop online</a>
+            <a href="https://www.instagram.com/5atwastore1/" target="_blank" rel="noopener noreferrer">Instagram</a>
+            <a href="https://www.facebook.com/people/5atwa-Footwear/61568268364019/" target="_blank" rel="noopener noreferrer">Facebook</a>
+            <a href="https://www.tiktok.com/@5atwa.store" target="_blank" rel="noopener noreferrer">TikTok</a>
+            <a href="https://www.google.com/maps?q=30.03959083557129,31.26117706298828&amp;z=17&amp;hl=en" target="_blank" rel="noopener noreferrer">Directions</a>
+          </nav>
+        </div>
+
+        <p class="footer__fine mono">Prices and offers follow the live 5ATWA online store. Store address and location via Google Maps.</p>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Sticky mobile action bar — appears once the poster scrolls away, yields to the footer -->
+  <div class="mobile-bar" id="mobileBar" aria-label="Quick actions" inert>
+    <a class="mobile-bar__shop" href="https://5atwa.myeasyorders.com/" target="_blank" rel="noopener noreferrer" aria-label="Shop online at the 5ATWA store (opens in a new tab)">
+      <span>Shop online</span><svg class="icon" aria-hidden="true"><use href="#i-arrow-ur"/></svg>
+    </a>
+    <a class="mobile-bar__visit" href="https://www.google.com/maps?q=30.03959083557129,31.26117706298828&amp;z=17&amp;hl=en" target="_blank" rel="noopener noreferrer" aria-label="Get directions to the 5ATWA store in Google Maps (opens in a new tab)">
+      <svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg><span>Directions</span>
+    </a>
+  </div>
+
+  <!-- Copy / share feedback toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true">
+    <svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span id="toastText"></span>
+  </div>
+
+  <!-- Local vendor scripts keep the page fast, private and CDN-independent -->
+  <script src="assets/js/vendor/gsap.min.js" defer></script>
+  <script src="assets/js/vendor/ScrollTrigger.min.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+</body>
+</html>

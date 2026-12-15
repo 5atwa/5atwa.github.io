@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+# Sitemap: add your Netlify URL + /sitemap.xml here once the site is live.
